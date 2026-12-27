@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.einstein1987.piquenique",
+        "sha256_cert_fingerprints": ["9B:27:CD:F2:71:32:24:3F:90:0D:D1:FA:1E:C5:09:DB:88:16:DE:A5:10:1E:86:E4:E6:BB:6E:34:30:B2:E2:40"]
+      }
+    }]
