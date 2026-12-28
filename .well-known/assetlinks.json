@@ -11,5 +11,17 @@
         "82:E0:04:72:9F:32:D4:34:EE:E7:BB:70:E1:86:09:77:B3:2F:32:3A:FE:33:56:28:CC:FA:F6:19:97:32:D0:31"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.einstein1987.ouestgladys",
+      "sha256_cert_fingerprints": [
+        "61:ED:92:C7:AF:7D:A3:F4:D6:DA:E0:90:8E:7B:E1:93:8F:6A:40:6C:69:42:22:56:5F:E8:20:2E:85:29:CB:B9"
+      ]
+    }
   }
 ]
