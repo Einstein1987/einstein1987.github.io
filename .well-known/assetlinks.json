@@ -20,7 +20,8 @@
       "namespace": "android_app",
       "package_name": "io.github.einstein1987.ouestgladys",
       "sha256_cert_fingerprints": [
-        "61:ED:92:C7:AF:7D:A3:F4:D6:DA:E0:90:8E:7B:E1:93:8F:6A:40:6C:69:42:22:56:5F:E8:20:2E:85:29:CB:B9"
+        "61:ED:92:C7:AF:7D:A3:F4:D6:DA:E0:90:8E:7B:E1:93:8F:6A:40:6C:69:42:22:56:5F:E8:20:2E:85:29:CB:B9",
+        "18:9D:C8:5A:BC:51:59:72:02:5B:4F:BC:AF:7B:15:69:A3:1B:0C:50:0B:37:E1:16:3A:1D:91:4E:37:BE:D1:95"
       ]
     }
   }
